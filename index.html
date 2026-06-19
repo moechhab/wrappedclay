@@ -1,0 +1,842 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wrapped Clay — The Ultimate Exhibition</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="super-nav">
+      <div class="nav-wrapper">
+        <a href="#home" class="brand-monogram">WRAPPED CLAY</a>
+        <ul class="nav-menu">
+          <li><a href="#home" class="menu-link">Home</a></li>
+          <li><a href="#showroom" class="menu-link">Shop</a></li>
+          <li><a href="#philosophy" class="menu-link">About Us</a></li>
+          <li><a href="#concierge" class="menu-link">Contact Us</a></li>
+        </ul>
+        <div class="luxury-cart-trigger" onclick="toggleLuxuryCart(true)">
+          <span class="trigger-label">BAG</span>
+          <div class="icon-badge-container">
+            <i class="fa-solid fa-basket-shopping"></i>
+            <span id="global-cart-counter">0</span>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <header id="home" class="cinematic-hero">
+      <div class="hero-overlay-gradient"></div>
+      <div class="hero-core-content">
+        <span class="editorial-badge">Limited Drop — 2026</span>
+        <h1>Wrapped Clay</h1>
+        <p class="hero-description">
+          A curated collection of raw, home-made clay covers. Shaped completely
+          by hand from organic earth, each piece delivers a heavy, tactile
+          texture designed to turn your device into functional art.
+        </p>
+        <div class="hero-action-row">
+          <a href="#showroom" class="btn-luxury">Enter Shop</a>
+          <span class="flat-pricing-tag">All Curated Pieces Flat $10</span>
+        </div>
+      </div>
+    </header>
+
+    <section id="showroom" class="showroom-section">
+      <div class="showroom-meta-header">
+        <div class="meta-left">
+          <span class="section-index">01 / ONLINE SHOP</span>
+          <h2>The Archetypes</h2>
+        </div>
+      </div>
+
+      <div class="ultimate-showroom-grid">
+        <div class="luxury-product-card" data-clay-id="1" data-current-pos="0">
+          <div class="spatial-viewer-viewport">
+            <button
+              class="micro-nav-arrow arrow-position-left"
+              onclick="moveSlide(this, -1)"
+            >
+              <i class="fa-solid fa-arrow-left-long"></i>
+            </button>
+            <div class="spatial-image-rail">
+              <img
+                src="./pic1_1.jpg"
+                alt="Clay 1 Front"
+                onerror="
+                  this.src =
+                    'https://via.placeholder.com/500x450?text=Clay+1+-+Angle+A'
+                "
+              />
+              <img
+                src="./pic1_2.jpg"
+                alt="Clay 1 Profile"
+                onerror="
+                  this.src =
+                    'https://via.placeholder.com/500x450?text=Clay+1+-+Angle+B'
+                "
+              />
+              <img
+                src="./pic1_3.jpg"
+                alt="Clay 1 Macro"
+                onerror="
+                  this.src =
+                    'https://via.placeholder.com/500x450?text=Clay+1+-+Angle+C'
+                "
+              />
+            </div>
+            <button
+              class="micro-nav-arrow arrow-position-right"
+              onclick="moveSlide(this, 1)"
+            >
+              <i class="fa-solid fa-arrow-right-long"></i>
+            </button>
+            <div class="spatial-index-dots">
+              <span class="dot-indicator active-view"></span>
+              <span class="dot-indicator"></span>
+              <span class="dot-indicator"></span>
+            </div>
+          </div>
+          <div class="card-descriptive-footer">
+            <div class="card-headline-row">
+              <h3>Death Grin Case</h3>
+              <span class="cost-metric">$10.00</span>
+            </div>
+            <button
+              class="btn-purchase-bag"
+              onclick="appendItemToGlobalCart(1)"
+            >
+              Acquire Piece
+            </button>
+          </div>
+        </div>
+
+        <div class="luxury-product-card" data-clay-id="2" data-current-pos="0">
+          <div class="spatial-viewer-viewport">
+            <button
+              class="micro-nav-arrow arrow-position-left"
+              onclick="moveSlide(this, -1)"
+            >
+              <i class="fa-solid fa-arrow-left-long"></i>
+            </button>
+            <div class="spatial-image-rail">
+              <img
+                src="./pic2_1.jpg"
+                alt="Clay 2 Front"
+                onerror="
+                  this.src =
+                    'https://via.placeholder.com/500x450?text=Clay+2+-+Angle+A'
+                "
+              />
+              <img
+                src="./pic2_2.jpg"
+                alt="Clay 2 Profile"
+                onerror="
+                  this.src =
+                    'https://via.placeholder.com/500x450?text=Clay+2+-+Angle+B'
+                "
+              />
+              <img
+                src="./pic2_3.jpg"
+                alt="Clay 2 Macro"
+                onerror="
+                  this.src =
+                    'https://via.placeholder.com/500x450?text=Clay+2+-+Angle+C'
+                "
+              />
+            </div>
+            <button
+              class="micro-nav-arrow arrow-position-right"
+              onclick="moveSlide(this, 1)"
+            >
+              <i class="fa-solid fa-arrow-right-long"></i>
+            </button>
+            <div class="spatial-index-dots">
+              <span class="dot-indicator active-view"></span>
+              <span class="dot-indicator"></span>
+              <span class="dot-indicator"></span>
+            </div>
+          </div>
+          <div class="card-descriptive-footer">
+            <div class="card-headline-row">
+              <h3>Carl</h3>
+              <span class="cost-metric">$10.00</span>
+            </div>
+            <button
+              class="btn-purchase-bag"
+              onclick="appendItemToGlobalCart(2)"
+            >
+              Acquire Piece
+            </button>
+          </div>
+        </div>
+
+        <div class="luxury-product-card" data-clay-id="3" data-current-pos="0">
+          <div class="spatial-viewer-viewport">
+            <button
+              class="micro-nav-arrow arrow-position-left"
+              onclick="moveSlide(this, -1)"
+            >
+              <i class="fa-solid fa-arrow-left-long"></i>
+            </button>
+            <div class="spatial-image-rail">
+              <img
+                src="./pic3_1.jpg"
+                alt="Clay 3 Front"
+                onerror="
+                  this.src =
+                    'https://via.placeholder.com/500x450?text=Clay+3+-+Angle+A'
+                "
+              />
+              <img
+                src="./PIC3_2.jpg"
+                alt="Clay 3 Profile"
+                onerror="
+                  this.src =
+                    'https://via.placeholder.com/500x450?text=Clay+3+-+Angle+B'
+                "
+              />
+              <img
+                src="./pic3_3.jpg"
+                alt="Clay 3 Macro"
+                onerror="
+                  this.src =
+                    'https://via.placeholder.com/500x450?text=Clay+3+-+Angle+C'
+                "
+              />
+            </div>
+            <button
+              class="micro-nav-arrow arrow-position-right"
+              onclick="moveSlide(this, 1)"
+            >
+              <i class="fa-solid fa-arrow-right-long"></i>
+            </button>
+            <div class="spatial-index-dots">
+              <span class="dot-indicator active-view"></span>
+              <span class="dot-indicator"></span>
+              <span class="dot-indicator"></span>
+            </div>
+          </div>
+          <div class="card-descriptive-footer">
+            <div class="card-headline-row">
+              <h3>Molly Case</h3>
+              <span class="cost-metric">$10.00</span>
+            </div>
+            <button
+              class="btn-purchase-bag"
+              onclick="appendItemToGlobalCart(3)"
+            >
+              Acquire Piece
+            </button>
+          </div>
+        </div>
+
+        <div class="luxury-product-card" data-clay-id="4" data-current-pos="0">
+          <div class="spatial-viewer-viewport">
+            <button
+              class="micro-nav-arrow arrow-position-left"
+              onclick="moveSlide(this, -1)"
+            >
+              <i class="fa-solid fa-arrow-left-long"></i>
+            </button>
+            <div class="spatial-image-rail">
+              <img
+                src="./pic4_1.jpg"
+                alt="Clay 4 Front"
+                onerror="
+                  this.src =
+                    'https://via.placeholder.com/500x450?text=Clay+4+-+Angle+A'
+                "
+              />
+              <img
+                src="./pic4_2.jpg"
+                alt="Clay 4 Profile"
+                onerror="
+                  this.src =
+                    'https://via.placeholder.com/500x450?text=Clay+4+-+Angle+B'
+                "
+              />
+              <img
+                src="./pic4_3.jpg"
+                alt="Clay 4 Macro"
+                onerror="
+                  this.src =
+                    'https://via.placeholder.com/500x450?text=Clay+4+-+Angle+C'
+                "
+              />
+            </div>
+            <button
+              class="micro-nav-arrow arrow-position-right"
+              onclick="moveSlide(this, 1)"
+            >
+              <i class="fa-solid fa-arrow-right-long"></i>
+            </button>
+            <div class="spatial-index-dots">
+              <span class="dot-indicator active-view"></span>
+              <span class="dot-indicator"></span>
+              <span class="dot-indicator"></span>
+            </div>
+          </div>
+          <div class="card-descriptive-footer">
+            <div class="card-headline-row">
+              <h3>Back From Dead Case</h3>
+              <span class="cost-metric">$10.00</span>
+            </div>
+            <button
+              class="btn-purchase-bag"
+              onclick="appendItemToGlobalCart(4)"
+            >
+              Acquire Piece
+            </button>
+          </div>
+        </div>
+
+        <div class="luxury-product-card" data-clay-id="5" data-current-pos="0">
+          <div class="spatial-viewer-viewport">
+            <button
+              class="micro-nav-arrow arrow-position-left"
+              onclick="moveSlide(this, -1)"
+            >
+              <i class="fa-solid fa-arrow-left-long"></i>
+            </button>
+            <div class="spatial-image-rail">
+              <img
+                src="./pic5_1.jpg"
+                alt="Clay 5 Front"
+                onerror="
+                  this.src =
+                    'https://via.placeholder.com/500x450?text=Clay+5+-+Angle+A'
+                "
+              />
+              <img
+                src="./pic5_2.jpg"
+                alt="Clay 5 Profile"
+                onerror="
+                  this.src =
+                    'https://via.placeholder.com/500x450?text=Clay+5+-+Angle+B'
+                "
+              />
+              <img
+                src="./pic5_3.jpg"
+                alt="Clay 5 Macro"
+                onerror="
+                  this.src =
+                    'https://via.placeholder.com/500x450?text=Clay+5+-+Angle+C'
+                "
+              />
+            </div>
+            <button
+              class="micro-nav-arrow arrow-position-right"
+              onclick="moveSlide(this, 1)"
+            >
+              <i class="fa-solid fa-arrow-right-long"></i>
+            </button>
+            <div class="spatial-index-dots">
+              <span class="dot-indicator active-view"></span>
+              <span class="dot-indicator"></span>
+              <span class="dot-indicator"></span>
+            </div>
+          </div>
+          <div class="card-descriptive-footer">
+            <div class="card-headline-row">
+              <h3>Ugly SpongeBob Case</h3>
+              <span class="cost-metric">$10.00</span>
+            </div>
+            <button
+              class="btn-purchase-bag"
+              onclick="appendItemToGlobalCart(5)"
+            >
+              Acquire Piece
+            </button>
+          </div>
+        </div>
+
+        <div class="luxury-product-card" data-clay-id="6" data-current-pos="0">
+          <div class="spatial-viewer-viewport">
+            <button
+              class="micro-nav-arrow arrow-position-left"
+              onclick="moveSlide(this, -1)"
+            >
+              <i class="fa-solid fa-arrow-left-long"></i>
+            </button>
+            <div class="spatial-image-rail">
+              <img
+                src="./pic6_1.jpg"
+                alt="Clay 6 Front"
+                onerror="
+                  this.src =
+                    'https://via.placeholder.com/500x450?text=Clay+6+-+Angle+A'
+                "
+              />
+              <img
+                src="./pic6_3.jpg"
+                alt="Clay 6 Profile"
+                onerror="
+                  this.src =
+                    'https://via.placeholder.com/500x450?text=Clay+6+-+Angle+B'
+                "
+              />
+              <img
+                src="./pic6_2.jpg"
+                alt="Clay 6 Macro"
+                onerror="
+                  this.src =
+                    'https://via.placeholder.com/500x450?text=Clay+6+-+Angle+C'
+                "
+              />
+            </div>
+            <button
+              class="micro-nav-arrow arrow-position-right"
+              onclick="moveSlide(this, 1)"
+            >
+              <i class="fa-solid fa-arrow-right-long"></i>
+            </button>
+            <div class="spatial-index-dots">
+              <span class="dot-indicator active-view"></span>
+              <span class="dot-indicator"></span>
+              <span class="dot-indicator"></span>
+            </div>
+          </div>
+          <div class="card-descriptive-footer">
+            <div class="card-headline-row">
+              <h3>Poison Kiss Case</h3>
+              <span class="cost-metric">$10.00</span>
+            </div>
+            <button
+              class="btn-purchase-bag"
+              onclick="appendItemToGlobalCart(6)"
+            >
+              Acquire Piece
+            </button>
+          </div>
+        </div>
+
+        <div class="luxury-product-card" data-clay-id="7" data-current-pos="0">
+          <div class="spatial-viewer-viewport">
+            <button
+              class="micro-nav-arrow arrow-position-left"
+              onclick="moveSlide(this, -1)"
+            >
+              <i class="fa-solid fa-arrow-left-long"></i>
+            </button>
+            <div class="spatial-image-rail">
+              <img
+                src="./pic7_1.jpg"
+                alt="Clay 7 Front"
+                onerror="
+                  this.src =
+                    'https://via.placeholder.com/500x450?text=Clay+7+-+Angle+A'
+                "
+              />
+              <img
+                src="./pic7_2.jpg"
+                alt="Clay 7 Profile"
+                onerror="
+                  this.src =
+                    'https://via.placeholder.com/500x450?text=Clay+7+-+Angle+B'
+                "
+              />
+              <img
+                src="./pic7_3.jpg"
+                alt="Clay 7 Macro"
+                onerror="
+                  this.src =
+                    'https://via.placeholder.com/500x450?text=Clay+7+-+Angle+C'
+                "
+              />
+            </div>
+            <button
+              class="micro-nav-arrow arrow-position-right"
+              onclick="moveSlide(this, 1)"
+            >
+              <i class="fa-solid fa-arrow-right-long"></i>
+            </button>
+            <div class="spatial-index-dots">
+              <span class="dot-indicator active-view"></span>
+              <span class="dot-indicator"></span>
+              <span class="dot-indicator"></span>
+            </div>
+          </div>
+          <div class="card-descriptive-footer">
+            <div class="card-headline-row">
+              <h3>Nerd Case</h3>
+              <span class="cost-metric">$10.00</span>
+            </div>
+            <button
+              class="btn-purchase-bag"
+              onclick="appendItemToGlobalCart(7)"
+            >
+              Acquire Piece
+            </button>
+          </div>
+        </div>
+
+        <div class="luxury-product-card" data-clay-id="8" data-current-pos="0">
+          <div class="spatial-viewer-viewport">
+            <button
+              class="micro-nav-arrow arrow-position-left"
+              onclick="moveSlide(this, -1)"
+            >
+              <i class="fa-solid fa-arrow-left-long"></i>
+            </button>
+            <div class="spatial-image-rail">
+              <img
+                src="./pic8_1.jpg"
+                alt="Clay 8 Front"
+                onerror="
+                  this.src =
+                    'https://via.placeholder.com/500x450?text=Clay+8+-+Angle+A'
+                "
+              />
+              <img
+                src="./pic8_2.jpg"
+                alt="Clay 8 Profile"
+                onerror="
+                  this.src =
+                    'https://via.placeholder.com/500x450?text=Clay+8+-+Angle+B'
+                "
+              />
+              <img
+                src="./pic8_3.jpg"
+                alt="Clay 8 Macro"
+                onerror="
+                  this.src =
+                    'https://via.placeholder.com/500x450?text=Clay+8+-+Angle+C'
+                "
+              />
+            </div>
+
+            <button
+              class="micro-nav-arrow arrow-position-right"
+              onclick="moveSlide(this, 1)"
+            >
+              <i class="fa-solid fa-arrow-right-long"></i>
+            </button>
+            <div class="spatial-index-dots">
+              <span class="dot-indicator active-view"></span>
+              <span class="dot-indicator"></span>
+              <span class="dot-indicator"></span>
+            </div>
+          </div>
+          <div class="card-descriptive-footer">
+            <div class="card-headline-row">
+              <h3>Tweaked Out Case</h3>
+              <span class="cost-metric">$10.00</span>
+            </div>
+            <button
+              class="btn-purchase-bag"
+              onclick="appendItemToGlobalCart(8)"
+            >
+              Acquire Piece
+            </button>
+          </div>
+        </div>
+
+        <div class="luxury-product-card" data-clay-id="9" data-current-pos="0">
+          <div class="spatial-viewer-viewport">
+            <button
+              class="micro-nav-arrow arrow-position-left"
+              onclick="moveSlide(this, -1)"
+            >
+              <i class="fa-solid fa-arrow-left-long"></i>
+            </button>
+            <div class="spatial-image-rail">
+              <img
+                src="./pic9_1.jpg"
+                alt="Clay 9 Front"
+                onerror="
+                  this.src =
+                    'https://via.placeholder.com/500x450?text=Clay+9+-+Angle+A'
+                "
+              />
+              <img
+                src="./pic9_2.jpg"
+                alt="Clay 9 Profile"
+                onerror="
+                  this.src =
+                    'https://via.placeholder.com/500x450?text=Clay+9+-+Angle+B'
+                "
+              />
+              <img
+                src="./pic9_3.jpg"
+                alt="Clay 9 Macro"
+                onerror="
+                  this.src =
+                    'https://via.placeholder.com/500x450?text=Clay+9+-+Angle+C'
+                "
+              />
+            </div>
+            <button
+              class="micro-nav-arrow arrow-position-right"
+              onclick="moveSlide(this, 1)"
+            >
+              <i class="fa-solid fa-arrow-right-long"></i>
+            </button>
+            <div class="spatial-index-dots">
+              <span class="dot-indicator active-view"></span>
+              <span class="dot-indicator"></span>
+              <span class="dot-indicator"></span>
+            </div>
+          </div>
+          <div class="card-descriptive-footer">
+            <div class="card-headline-row">
+              <h3>Lighter McQueen Case</h3>
+              <span class="cost-metric">$10.00</span>
+            </div>
+            <button
+              class="btn-purchase-bag"
+              onclick="appendItemToGlobalCart(9)"
+            >
+              Acquire Piece
+            </button>
+          </div>
+        </div>
+
+        <div class="luxury-product-card" data-clay-id="10" data-current-pos="0">
+          <div class="spatial-viewer-viewport">
+            <button
+              class="micro-nav-arrow arrow-position-left"
+              onclick="moveSlide(this, -1)"
+            >
+              <i class="fa-solid fa-arrow-left-long"></i>
+            </button>
+            <div class="spatial-image-rail">
+              <img
+                src="./pic10_1.jpg"
+                alt="Clay 10 Front"
+                onerror="
+                  this.src =
+                    'https://via.placeholder.com/500x450?text=Clay+10+-+Angle+A'
+                "
+              />
+              <img
+                src="./pic10_2.jpg"
+                alt="Clay 10 Profile"
+                onerror="
+                  this.src =
+                    'https://via.placeholder.com/500x450?text=Clay+10+-+Angle+B'
+                "
+              />
+              <img
+                src="./pic10_3.jpg"
+                alt="Clay 10 Macro"
+                onerror="
+                  this.src =
+                    'https://via.placeholder.com/500x450?text=Clay+10+-+Angle+C'
+                "
+              />
+            </div>
+            <button
+              class="micro-nav-arrow arrow-position-right"
+              onclick="moveSlide(this, 1)"
+            >
+              <i class="fa-solid fa-arrow-right-long"></i>
+            </button>
+            <div class="spatial-index-dots">
+              <span class="dot-indicator active-view"></span>
+              <span class="dot-indicator"></span>
+              <span class="dot-indicator"></span>
+            </div>
+          </div>
+          <div class="card-descriptive-footer">
+            <div class="card-headline-row">
+              <h3>Stalker Case</h3>
+              <span class="cost-metric">$10.00</span>
+            </div>
+            <button
+              class="btn-purchase-bag"
+              onclick="appendItemToGlobalCart(10)"
+            >
+              Acquire Piece
+            </button>
+          </div>
+        </div>
+
+        <div class="luxury-product-card" data-clay-id="11" data-current-pos="0">
+          <div class="spatial-viewer-viewport">
+            <button
+              class="micro-nav-arrow arrow-position-left"
+              onclick="moveSlide(this, -1)"
+            >
+              <i class="fa-solid fa-arrow-left-long"></i>
+            </button>
+            <div class="spatial-image-rail">
+              <img
+                src="./pic11_1.jpg"
+                alt="Clay 11 Front"
+                onerror="
+                  this.src =
+                    'https://via.placeholder.com/500x450?text=Clay+11+-+Angle+A'
+                "
+              />
+              <img
+                src="./pic11_2.jpg"
+                alt="Clay 11 Profile"
+                onerror="
+                  this.src =
+                    'https://via.placeholder.com/500x450?text=Clay+11+-+Angle+B'
+                "
+              />
+              <img
+                src="./pic11_3.jpg"
+                alt="Clay 11 Macro"
+                onerror="
+                  this.src =
+                    'https://via.placeholder.com/500x450?text=Clay+11+-+Angle+C'
+                "
+              />
+            </div>
+            <button
+              class="micro-nav-arrow arrow-position-right"
+              onclick="moveSlide(this, 1)"
+            >
+              <i class="fa-solid fa-arrow-right-long"></i>
+            </button>
+            <div class="spatial-index-dots">
+              <span class="dot-indicator active-view"></span>
+              <span class="dot-indicator"></span>
+              <span class="dot-indicator"></span>
+            </div>
+          </div>
+          <div class="card-descriptive-footer">
+            <div class="card-headline-row">
+              <h3>Pimp Case</h3>
+              <span class="cost-metric">$10.00</span>
+            </div>
+            <button
+              class="btn-purchase-bag"
+              onclick="appendItemToGlobalCart(11)"
+            >
+              Acquire Piece
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="philosophy" class="editorial-block">
+      <div class="editorial-grid">
+        <div class="editorial-image-frame frame-left">
+          <div class="editorial-img image-one"></div>
+        </div>
+        <div class="editorial-text-content">
+          <span class="block-tag">02 / ABOUT US</span>
+          <h3>Welcome to Wrapped Clay!</h3>
+          <p>
+            We create handmade clay pieces with care, creativity, and attention
+            to detail. Every item is crafted by hand, making each piece unique
+            and special. Our goal is to turn simple clay into beautiful
+            creations that can be used as gifts, decorations, or personal
+            keepsakes. We take pride in the quality of our work and the
+            happiness our products bring to our customers.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="concierge" class="concierge-section">
+      <span class="tag-center">04 / CONTACT US</span>
+      <h2>Inquiries & Custom Commissions</h2>
+      <p>
+        Have a question or want to place a custom order? We're always happy to
+        help. Feel free to contact us through WhatsApp,Instagram and Tiktok and
+        we'll get back to you as soon as possible.
+      </p>
+
+      <div class="social-connect-hub">
+        <a
+          href="https://wa.me/96176697215"
+          target="_blank"
+          class="social-capsule whatsapp-brand"
+        >
+          <i class="fa-brands fa-whatsapp"></i>
+          <span>WhatsApp</span>
+        </a>
+        <a
+          href="https://www.instagram.com/warped_clay"
+          target="_blank"
+          class="social-capsule instagram-brand"
+        >
+          <i class="fa-brands fa-instagram"></i>
+          <span>Instagram</span>
+        </a>
+        <a
+          href="https://www.tiktok.com/@warped.clay?_r=1&_t=ZS-97ILv7QgZsu
+"
+          target="_blank"
+          class="social-capsule tiktok-brand"
+        >
+          <i class="fa-brands fa-tiktok"></i>
+          <span>TikTok</span>
+        </a>
+      </div>
+    </section>
+
+    <div id="luxury-cart" class="luxury-cart-drawer">
+      <div class="cart-inner-header">
+        <div>
+          <h3>Your Curation</h3>
+          <p class="cart-subtitle">
+            <span id="cart-item-count-string">0 items</span> ready for dispatch
+          </p>
+        </div>
+        <button class="cart-dismiss-btn" onclick="toggleLuxuryCart(false)">
+          <i class="fa-solid fa-arrow-right-long"></i>
+        </button>
+      </div>
+
+      <div id="luxury-cart-stack" class="cart-stack-body"></div>
+
+      <div class="cart-inner-footer">
+        <div class="summary-matrix">
+          <div class="matrix-row">
+            <span class="matrix-label">Subtotal</span>
+            <span class="matrix-value" id="subtotal-display-value">$0.00</span>
+          </div>
+          <div class="matrix-row">
+            <span class="matrix-label">Shipping & Crating</span>
+            <span class="matrix-value gratis">COMPLIMENTARY</span>
+          </div>
+        </div>
+        <button
+          class="whatsapp-checkout-trigger"
+          onclick="executeWhatsAppCheckout()"
+        >
+          <span class="btn-text">Transmit Order To WhatsApp</span>
+          <i class="fa-brands fa-whatsapp"></i>
+        </button>
+      </div>
+    </div>
+
+    <div
+      id="global-blur-overlay"
+      class="global-blur-overlay"
+      onclick="toggleLuxuryCart(false)"
+    ></div>
+
+    <footer class="studio-footer">
+      <div class="footer-row">
+        <p>
+          &copy; 2026 Wrapped Clay Studio. All Rights Reserved. Conceptualized
+          in Organic Ceramics.
+        </p>
+        <p class="technical-stamp">
+          REST API v2.4 // SECURE ENCRYPTED WHATSAPP GATEWAY
+        </p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
